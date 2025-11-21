@@ -1,0 +1,3 @@
+image dithering library
+
+wip
